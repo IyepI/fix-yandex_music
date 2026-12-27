@@ -1,6 +1,5 @@
-
 function fixCollectionLink () {
-    const link = document.querySelector('aside span[title="Коллекция"]')?.closest('a');
+     const link = document.querySelector('use[*|href^="#navigationCollection"]')?.closest('a, button');
 
     if (link && !link.dataset.fixed) {
         link.setAttribute('href', '/collection');
